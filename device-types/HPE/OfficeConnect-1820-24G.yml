@@ -8,7 +8,7 @@ is_full_depth: false
 weight: 2.72
 weight_unit: kg
 front_image: true
-rear_image: false
+rear_image: true
 comments: '[HPE OfficeConnect 1820 Switch Series](https://www.hpe.com/psnow/doc/c04518995?jumpid=in_lit-psnow-red)'
 power-ports:
   - name: PS1
