@@ -1,0 +1,17 @@
+---
+manufacturer: HPE
+model: E642 1200
+slug: hpe-e642-1200
+form_factor: 4-post-cabinet
+description: 42U 600mm x 1200mm HPE Enterprise Series Rack
+width: 19
+u_height: 42
+starting_unit: 1
+outer_width: 598
+outer_height: 2007
+outer_depth: 1300
+outer_unit: mm
+weight: 114
+max_weight: 1361
+weight_unit: kg
+desc_units: false
